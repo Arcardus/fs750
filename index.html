@@ -361,12 +361,12 @@
 
           <label for="macInput">Device MAC address</label>
           <div class="input-row">
-            <input id="macInput" spellcheck="false" autocomplete="off" inputmode="text" placeholder="00:15:77:12:B4:CC" value="00:15:77:12:B4:CC" />
+            <input id="macInput" spellcheck="false" autocomplete="off" inputmode="text" placeholder="02:00:00:00:00:01" value="" />
             <button id="calculateButton" type="button">Calculate</button>
           </div>
           <p class="help">
-            Accepted formats: <code>00 15 77 12 B4 CC</code>, <code>00:15:77:12:B4:CC</code>,
-            <code>00-15-77-12-B4-CC</code>, or <code>00157712B4CC</code>.
+            Accepted formats: <code>02 00 00 00 00 01</code>, <code>02:00:00:00:00:01</code>,
+            <code>02-00-00-00-00-01</code>, or <code>020000000001</code>.
           </p>
 
           <div class="result-box" aria-live="polite">
@@ -396,9 +396,9 @@
           </ul>
 
           <div class="examples" aria-label="Example inputs">
-            <span class="example" data-mac="00:15:77:12:B4:CC">00:15:77:12:B4:CC</span>
-            <span class="example" data-mac="00 40 33 ac 72 30">00 40 33 ac 72 30</span>
-            <span class="example" data-mac="00157712B4CC">00157712B4CC</span>
+            <span class="example" data-mac="02:00:00:00:00:01">02:00:00:00:00:01</span>
+            <span class="example" data-mac="0a 00 00 00 00 02">0a 00 00 00 00 02</span>
+            <span class="example" data-mac="aa0000000003">aa0000000003</span>
           </div>
 
           <div class="note">
@@ -556,8 +556,6 @@
         calculateAndRender();
       });
     });
-
-    calculateAndRender();
   </script>
 </body>
 </html>
